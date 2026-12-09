@@ -53,53 +53,6 @@ A few things you'll find across my public projects.
   </picture>
 </p>
 
-## Things I've been building
-
-<p align="center">
-  <a href="https://github.com/Nyuuk/datein">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=datein&amp;hide_border=true&amp;bg_color=1E2D28&amp;title_color=B9D2AF&amp;text_color=E8E1D4&amp;icon_color=D69A7A">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=datein&amp;hide_border=true&amp;bg_color=F6F1E7&amp;title_color=2F493F&amp;text_color=2F493F&amp;icon_color=B46D51" alt="Datein repository card" width="410">
-    </picture>
-  </a>
-  <a href="https://github.com/Nyuuk/NebengBeli">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=NebengBeli&amp;hide_border=true&amp;bg_color=1E2D28&amp;title_color=B9D2AF&amp;text_color=E8E1D4&amp;icon_color=D69A7A">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=NebengBeli&amp;hide_border=true&amp;bg_color=F6F1E7&amp;title_color=2F493F&amp;text_color=2F493F&amp;icon_color=B46D51" alt="NebengBeli repository card" width="410">
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Nyuuk/tuntas">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=tuntas&amp;hide_border=true&amp;bg_color=1E2D28&amp;title_color=B9D2AF&amp;text_color=E8E1D4&amp;icon_color=D69A7A">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=tuntas&amp;hide_border=true&amp;bg_color=F6F1E7&amp;title_color=2F493F&amp;text_color=2F493F&amp;icon_color=B46D51" alt="Tuntas repository card" width="410">
-    </picture>
-  </a>
-  <a href="https://github.com/Nyuuk/asset-api">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=asset-api&amp;hide_border=true&amp;bg_color=1E2D28&amp;title_color=B9D2AF&amp;text_color=E8E1D4&amp;icon_color=D69A7A">
-      <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nyuuk&amp;repo=asset-api&amp;hide_border=true&amp;bg_color=F6F1E7&amp;title_color=2F493F&amp;text_color=2F493F&amp;icon_color=B46D51" alt="Asset API repository card" width="410">
-    </picture>
-  </a>
-</p>
-
-<details>
-  <summary>Project notes &amp; direct links</summary>
-
-| Project | A little about it |
-| :--- | :--- |
-| [**Datein**](https://github.com/Nyuuk/datein) | Interactive, themed date invitations on Cloudflare Workers and D1. |
-| [**NebengBeli**](https://github.com/Nyuuk/NebengBeli) | An offline-first PWA for coordinating food orders at the office. |
-| [**Tuntas**](https://github.com/Nyuuk/tuntas) | An offline Android focus app built with Kotlin and Jetpack Compose. |
-| [**Asset API**](https://github.com/Nyuuk/asset-api) | A multitenant asset upload API backed by SeaweedFS. |
-
-</details>
-
-<p align="center">
-  <a href="https://github.com/Nyuuk?tab=repositories">Browse all my repositories</a>
-</p>
-
 ## GitHub at a glance
 
 <p align="center">
