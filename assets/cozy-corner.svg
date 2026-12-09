@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Nyuuk's cozy corner</title>
+  <desc id="desc">Stay curious. Build little things. A quiet desk with a laptop, a leafy plant, and a terracotta mug beside a window overlooking green hills.</desc>
+  <defs>
+    <clipPath id="window">
+      <rect x="651" y="34" width="222" height="170" rx="70"/>
+    </clipPath>
+  </defs>
+  <!-- Direction: a comfy hobby-coding space. Energy 1, rhythm 2, motion 1.
+       Cream and forest green keep the scene calm; terracotta draws the eye to
+       the warm mug. Serif lettering feels like a personal notebook. The desk
+       connects the illustration to learning programming. No animation. -->
+  <rect width="960" height="300" rx="20" fill="#F6F1E7"/>
+
+  <!-- A quiet, readable greeting. All fonts have local fallbacks. -->
+  <g fill="#2F493F">
+    <text x="56" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="44">Stay curious.</text>
+    <text x="56" y="154" font-family="Georgia, 'Times New Roman', serif" font-size="44">Build little things.</text>
+    <text x="58" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17">a little space for code &amp; learning</text>
+  </g>
+  <path d="M58 234H112" stroke="#B46D51" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Window and hills, kept behind the desk. -->
+  <rect x="651" y="34" width="222" height="170" rx="70" fill="#E1E7D9"/>
+  <circle cx="813" cy="80" r="21" fill="#F6F1E7"/>
+  <g clip-path="url(#window)">
+    <path d="M651 150C695 112 735 121 771 151C810 117 843 128 873 145V204H651Z" fill="#B4C2A8"/>
+    <path d="M651 178C712 143 746 155 785 174C818 151 847 160 873 176V204H651Z" fill="#7B9274"/>
+  </g>
+  <rect x="651" y="34" width="222" height="170" rx="70" stroke="#2F493F" stroke-width="4"/>
+  <path d="M762 36V202M653 117H871" stroke="#2F493F" stroke-width="4"/>
+  <path d="M640 205H884" stroke="#2F493F" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- A small plant growing beside the laptop. -->
+  <path d="M565 215V139M565 181L544 161M565 165L586 144" stroke="#2F493F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M564 154C544 150 540 134 547 123C562 128 570 138 564 154Z" fill="#7B9274"/>
+  <path d="M570 166C568 147 580 134 597 136C597 154 585 166 570 166Z" fill="#7B9274"/>
+  <path d="M554 183C535 185 523 173 525 158C543 156 555 166 554 183Z" fill="#7B9274"/>
+  <path d="M540 205H589L583 242H546Z" fill="#E1E7D9" stroke="#2F493F" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M540 215H588" stroke="#2F493F" stroke-width="3"/>
+
+  <!-- Laptop with a simple code mark, not a simulated app or terminal. -->
+  <rect x="625" y="157" width="156" height="87" rx="7" fill="#2F493F"/>
+  <rect x="633" y="165" width="140" height="68" rx="3" fill="#E1E7D9"/>
+  <g stroke="#2F493F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M686 189L674 199L686 209M720 189L732 199L720 209M708 185L698 213"/>
+  </g>
+  <path d="M612 244H794L785 251H621Z" fill="#7B9274" stroke="#2F493F" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- The mug repeats the greeting's small terracotta accent. -->
+  <path d="M854 212H864C880 212 880 233 864 233H854" stroke="#B46D51" stroke-width="7"/>
+  <path d="M823 206H857V237C857 246 823 246 823 237Z" fill="#B46D51"/>
+  <ellipse cx="840" cy="206" rx="17" ry="5" fill="#2F493F"/>
+  <path d="M831 192C823 183 839 181 831 170M847 188C839 179 855 177 847 166" stroke="#7B9274" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- The desk grounds the whole scene. -->
+  <path d="M510 253H903" stroke="#2F493F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M537 255V275M878 255V275" stroke="#2F493F" stroke-width="4" stroke-linecap="round"/>
+</svg>
